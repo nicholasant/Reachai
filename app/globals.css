@@ -1,0 +1,40 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0d0d0d;
+  --ink2: #444;
+  --ink3: #888;
+  --paper: #f8f5ef;
+  --paper2: #f0ece3;
+  --paper3: #e8e3d8;
+  --accent: #c84b2f;
+  --accent2: #1a3a2a;
+  --gold: #b8922a;
+  --card-bg: #ffffff;
+  --card-border: #e0dbd0;
+  --radius: 12px;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-ui: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+.cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  background: var(--accent);
+  margin-left: 1px;
+  animation: blink 0.9s infinite;
+  vertical-align: text-bottom;
+}
